@@ -3,14 +3,14 @@
 ##  Filename includable : CONNECTSERVER.inc.php 
 
 ### Global Constants : 
-**Server Information**
+**Variable about Default Server Information**
 - $SERVER = 'localhost' <- LocalServer are use for development
 - $USERNAME = 'root'
 - $PASSWORD = ''
 
-**MySQLi link connection**
--$SERVERCONNECTION = null; <- Use for connection into only one database
--$SERVERCONNECTIONS = array(); <- Use for connection into multiple database
+**Variable About MySQLi link connection**
+- $SERVERCONNECTION = null; <- Use for connection into only one database
+- $SERVERCONNECTIONS = array(); <- Use for connection into multiple database
 
 ### ConnectToDefaultServer($databasename,$assoc_index=null)
 - $databasename - (string) the name of the database you want to connect to.
