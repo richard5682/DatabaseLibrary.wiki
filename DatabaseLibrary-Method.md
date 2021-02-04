@@ -17,7 +17,7 @@ $SERVERCONNECTIONS = array(); <- Use for connection into multiple database
 - $assoc_index - (string) the associative index for the $SERVERCONNECTIONS variable
 
 
-# ConnectToServer($databasename,$servername = null,$username = null,$password = null,$assoc_index = null)
+### ConnectToServer($databasename,$servername = null,$username = null,$password = null,$assoc_index = null)
 use to connect into a server domain and database and store it in $SERVERCONNECTIONS ( if $assoc_index = null -> at $SERVERCONNECTION)
 - $databasename - (string) the name of the database you want to connect to.
 - $servername - (string) the name of the server domain ( if null will use -> $SERVER)
