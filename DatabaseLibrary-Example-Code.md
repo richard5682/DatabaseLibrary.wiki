@@ -1,4 +1,4 @@
-<?php
+`<?php
 	include_once("DatabaseLibrary/CONNECTSERVER.inc.php");
 
         //CONSTRUCT A SQL REQUEST
@@ -24,4 +24,4 @@
                  echo("CONNECTION FAILED!");
         }
 	
-?>
+?>`
