@@ -1,1 +1,1 @@
-Check [page2](page2)
+Check [DatabaseLibrary-Method](DatabaseLibrary-Method)
