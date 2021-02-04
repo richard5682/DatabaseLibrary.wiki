@@ -1,8 +1,8 @@
-###  DatabaseLibrary
+#  DatabaseLibrary
 
 ##  Filename includable : CONNECTSERVER.inc.php 
 
-# Global Constants : 
+### Global Constants : 
 **Server Information**
 $SERVER = 'localhost'; <- LocalServer are use for development
 $USERNAME = 'root';
@@ -12,7 +12,7 @@ $PASSWORD = '';
 $SERVERCONNECTION = null; <- Use for connection into only one database
 $SERVERCONNECTIONS = array(); <- Use for connection into multiple database
 
-# ConnectToDefaultServer($databasename,$assoc_index=null)
+### ConnectToDefaultServer($databasename,$assoc_index=null)
 - $databasename - (string) the name of the database you want to connect to.
 - $assoc_index - (string) the associative index for the $SERVERCONNECTIONS variable
 
@@ -25,7 +25,7 @@ use to connect into a server domain and database and store it in $SERVERCONNECTI
 - $password = (string) the password for the access in server ( if null will use -> $PASSWORD)
 - $assoc_index = (string) the string index where you want to store the connection in $SERVERCONNECTIONS
 
-# Construct_SELECTSQL($SELECT,$FROM,$WHERE,$VALUES)
+### Construct_SELECTSQL($SELECT,$FROM,$WHERE,$VALUES)
 - use to create the SQL string from array
 $SELECT = (array of string) put the collumn data you want to get here.
 $FROM = (string) put the table name of the data you want to get.
@@ -38,7 +38,7 @@ Example Output :
 SELECT `$SELECT[0]`,`$SELECT[1]`,... FROM `$FROM` WHERE `$WHERE[0]`='$VALUES[0]' AND `$WHERE[1]`='$VALUES[1]',...
 SELECT `username` FROM `users` WHERE `name` = 'Juan Dela Cruz'
 
-# QUERY_SQL($SQL,$ASSOCINDEX = null)
+### QUERY_SQL($SQL,$ASSOCINDEX = null)
 $SQL - (string) the SQL string you want to query
 $ASSOCINDEX - (string) the index for the array $SERVERCONNECTIONS ( if null -> the query will use the $SERVERCONNECTION link)
 
