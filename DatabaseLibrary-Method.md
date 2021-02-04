@@ -4,9 +4,9 @@
 
 ### Global Constants : 
 **Server Information**
--$SERVER = 'localhost' <- LocalServer are use for development
--$USERNAME = 'root'
--$PASSWORD = ''
+- $SERVER = 'localhost' <- LocalServer are use for development
+- $USERNAME = 'root'
+- $PASSWORD = ''
 
 **MySQLi link connection**
 -$SERVERCONNECTION = null; <- Use for connection into only one database
