@@ -1,0 +1,1 @@
+Check [page2](page2)
