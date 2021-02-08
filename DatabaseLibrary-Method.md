@@ -47,16 +47,34 @@ Example Output :
 - SELECT `$SELECT[0]`,`$SELECT[1]`,... FROM `$FROM` WHERE `$WHERE[0]`='$VALUES[0]' AND `$WHERE[1]`='$VALUES[1]',...
 - SELECT `username` FROM `users` WHERE `name` = 'Juan Dela Cruz'
 
+### Construct_INSERTQL($INSERT,$WHERE,$VALUES)
+- use to create the SQL string from array
+- $INSERT = string of the name of the table you want this data to be inserted.
+- $WHERE = (array of string) put the name of the variables for the conditions here ( can be null );
+- $VALUES = (array of string ) put the value of the condition here respective to the $WHERE variable ( can be null );
+
+-return string on format of SQL.
+
+Example Output :
+- SELECT `$SELECT[0]`,`$SELECT[1]`,... FROM `$FROM` WHERE `$WHERE[0]`='$VALUES[0]' AND `$WHERE[1]`='$VALUES[1]',...
+- SELECT `username` FROM `users` WHERE `name` = 'Juan Dela Cruz'
 ***
 
-### QUERY_SQL($SQL,$ASSOCINDEX = null)
+### QUERY_SELECTSQL($SQL,$ASSOCINDEX = null)
+- use for SELECT sql queries
 - $SQL - (string) the SQL string you want to query
 - $ASSOCINDEX - (string) the index for the array $SERVERCONNECTIONS ( if null -> the query will use the $SERVERCONNECTION link)
--return all the associative output data from database
+- return all the associative output data from database
 ### Example Output:
 - $data = QUERY_SQL($SQL,$ASSOCINDEX=null);
 - $data[0]['username'] = user0
 - $data[1]['username'] = user1
+
+### QUERY_INSERTSQL($SQL,$ASSOCINDEX = null)
+- use for INSERT sql queries
+- $SQL - (string) the SQL string you want to query
+- $ASSOCINDEX - (string) the index for the array $SERVERCONNECTIONS ( if null -> the query will use the $SERVERCONNECTION link)
+- returns true if successful else false
 
 ***
 
