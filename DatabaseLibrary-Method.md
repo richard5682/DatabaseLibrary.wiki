@@ -47,7 +47,7 @@ Example Output :
 - SELECT `$SELECT[0]`,`$SELECT[1]`,... FROM `$FROM` WHERE `$WHERE[0]`='$VALUES[0]' AND `$WHERE[1]`='$VALUES[1]',...
 - SELECT `username` FROM `users` WHERE `name` = 'Juan Dela Cruz'
 
-### Construct_INSERTQL($INSERT,$WHERE,$VALUES)
+### Construct_INSERTSQL($INSERT,$WHERE,$VALUES)
 - use to create the SQL string from array
 - $INSERT = string of the name of the table you want this data to be inserted.
 - $WHERE = (array of string) put the name of the variables for the conditions here ( can be null );
