@@ -39,3 +39,8 @@
 
 ## getXMLConnection()
 - **return** : return the XMLHttpRequest.
+
+# XMLRECIEVER.php
+## Methods
+### writeXML()
+- write the XML header and footer and the implemented function writeData() 
